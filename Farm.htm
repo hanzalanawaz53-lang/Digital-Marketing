@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HN PRO Digital Marketing - Best Digital Marketing Services</title>
+    <meta name="description" content="HN PRO Digital Marketing offers top-notch SEO, social media marketing, PPC, content marketing, email marketing, and analytics services to boost your online presence. Get expert digital solutions today!">
+    <meta name="keywords" content="digital marketing, SEO services, social media marketing, PPC advertising, content marketing, email marketing, analytics, HN PRO">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #87CEEB, #4682B4); /* Sky-like gradient */
+            color: white;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+        header h1 {
+            font-size: 3em;
+            text-shadow: 0 0 10px #00FFFF, 0 0 20px #00FFFF; /* Neon effect */
+        }
+        .banner {
+            background: url('https://via.placeholder.com/1200x300/0000FF/FFFFFF?text=HN+PRO+Digital+Marketing+Banner') no-repeat center;
+            height: 300px;
+            background-size: cover;
+            margin-bottom: 20px;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .page {
+            display: none;
+        }
+        .active {
+            display: block;
+        }
+        h1, h2 {
+            color: #FFD700;
+        }
+        .service {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #00FFFF;
+            border-radius: 10px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 0 10px #00FFFF; /* Neon glow */
+        }
+        .service:hover {
+            box-shadow: 0 0 20px #00FFFF, 0 0 30px #00FFFF; /* Enhanced neon on hover */
+            transform: scale(1.05);
+        }
+        .service img {
+            width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding-top: 60px;
+        }
+        .modal-content {
+            background-color: #fff;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+            color: black;
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .close:hover {
+            color: black;
+            cursor: pointer;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        input, textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>HN PRO Digital Marketing</h1>
+        <p>Boost your online presence with expert strategies.</p>
+    </header>
+    <div class="banner"></div>
+    <nav>
+        <ul>
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('about')">About</a></li>
+            <li><a href="#" onclick="showPage('services')">Services</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <h2>Welcome to HN PRO Digital Marketing</h2>
+        <p>In today's digital world, your online presence is everything. At HN PRO Digital Marketing, we specialize in transforming your business with cutting-edge strategies that drive results. From search engine optimization (SEO) to social media marketing, pay-per-click (PPC) campaigns, content marketing, email marketing, and analytics, our expert team ensures your brand stands out. Whether you're a startup or an established enterprise, we tailor solutions to boost traffic, increase conversions, and maximize ROI. Discover how we can skyrocket your digital success with innovative, data-driven approaches. Contact us today for a free consultation and let's build your digital empire together!</p>
+        <p>Our services include comprehensive SEO audits, targeted social media campaigns, high-converting PPC ads, engaging content creation, personalized email strategies, and detailed analytics reporting. We use the latest tools and techniques to stay ahead of the competition. Join thousands of satisfied clients who have seen exponential growth with HN PRO. Your digital transformation starts here!</p>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <h2>About HN PRO Digital Marketing</h2>
+        <p>We are a team of passionate digital marketing experts with over 10 years of experience in helping businesses succeed online. Our mission is to provide tailored solutions that deliver real ROI. Whether you're a startup or an established company, we focus on data-driven strategies to elevate your brand. Founded in 2015, we've partnered with hundreds of clients across industries, from e-commerce to tech. Trust us to navigate the ever-changing digital landscape for you.</p>
+        <p>At HN PRO, we believe in transparency, innovation, and results. Our SEO-optimized campaigns ensure higher visibility, while our social media and PPC efforts drive targeted traffic. With a focus on content and email marketing, we build lasting relationships. Let us handle your digital needs so you can focus on growing your business.</p>
+    </section>
+
+    <!-- Services Page -->
+    <section id="services" class="page">
+        <h2>Our Services</h2>
+        <p>Discover our comprehensive digital marketing offerings. Each service is designed to address specific needs and drive results. Click on any service to learn more!</p>
+        
+        <div class="service" onclick="openModal('seo')">
+            <h3>Search Engine Optimization</h3>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.SoAlOJKBPUk74SWJ3Nv9gQHaDt?pid=Api&P=0&h=220" alt="Search Engine Optimization illustration">
+            <p>Enhance your website's visibility on search engines like Google. Our SEO strategies include keyword research, on-page optimization, and link building to improve rankings and organic traffic. With targeted efforts, we help you attract qualified leads and boost conversions.</p>
+        </div>
+        
+        <div class="service" onclick="openModal('ppc')">
+            <h3>Pay-Per-Click Advertising</h3>
+            <img src="https://f.hubspotusercontent20.net/hubfs/4440227/PPC%20infographic.jpg" alt="Pay-Per-Click Advertising infographic">
+            <p>Drive immediate traffic with targeted PPC campaigns on platforms like Google Ads and Bing. We optimize bids, create compelling ads, and track performance to maximize ROI. Ideal for quick results and precise audience targeting in competitive markets.</p>
+        </div>
+        
+        <div class="service" onclick="openModal('social')">
+            <h3>Social Media Marketing</h3>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.6ylrZvuKnRlwMt-eWjbJTgHaD4?pid=Api&P=0&h=220" alt="Social Media Marketing illustration">
+            <p>Build engagement and brand awareness on platforms like Facebook, Instagram, and LinkedIn. We create content calendars, run ads, and analyze metrics to grow your following and foster customer loyalty. Tailored for authentic connections.</p>
+        </div>
+        
+        <div class="service" onclick="openModal('content')">
+            <h3>Content Marketing</h3>
+            <img src="https://static.vecteezy.com/system/resources/previews/009/489/326/original/the-venn-diagram-of-content-marketing-strategy-has-three-elements-as-tactics-people-and-process-to-set-the-goal-of-the-market-the-process-of-work-have-asset-tool-and-tech-to-conceptualize-brand-free-vector.jpg" alt="Content Marketing strategy diagram">
+            <p>Produce valuable content like blogs, videos, and infographics to establish authority. Our approach includes SEO-optimized writing, multimedia production, and distribution strategies to attract and retain audiences. Drives long-term growth.</p>
+        </div>
+        
+        <div class="service" onclick="openModal('email')">
+            <h3>Email Marketing</h3>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.pPvG7R8_858HEqAXkdcFXwHaC9?pid=Api&P=0&h=220" alt="Email Marketing illustration">
+            <p>Engage customers with personalized email campaigns. We design newsletters, automate sequences, and segment lists for higher open rates and conversions. Perfect for nurturing leads and maintaining relationships post-sale.</p>
+        </div>
+        
+        <div class="service" onclick="openModal('analytics')">
+            <h3>Analytics and Reporting</h3>
+            <img src="https://as1.ftcdn.net/v2/jpg/05/78/46/90/1000_F_578469007_koamsZDAX4ynYE2M3bJAIb5xSy11QWc4.jpg" alt="Analytics and Reporting illustration">
+            <p>Track performance with tools like Google Analytics. We provide detailed reports on KPIs, insights for improvement, and data-driven recommendations. Ensures your strategies are effective and aligned with business goals.</p>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <h2>Contact Us</h2>
+        <p>Ready to get started? Fill out the form below, and we'll get back to you within 24 hours.</p>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p>Alternatively, email us at info@hnprodigital.com or call +1-234-567-890.</p>
+    </section>
+
+    <!-- Modals for Services -->
+    <div id="seo-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('seo')">&times;</span>
+            <h2>SEO Services Details</h2>
+            <p>Our SEO services include keyword research, on-page optimization, link building, and performance tracking. We help your site rank higher on Google, driving organic traffic and increasing visibility. SEO is essential for long-term success, and our experts use proven strategies to achieve top results. Packages start from $299/month.</p>
+        </div>
+    </div>
+    <div id="ppc-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('ppc')">&times;</span>
+            <h2>PPC Advertising Details</h2>
+            <p>Targeted PPC ads on Google, Bing, and more. We optimize bids, create compelling ads, and track performance to deliver high-quality leads. Ideal for quick results and measurable success. Budgets start from $500/month.</p>
+        </div>
+    </div>
+    <div id="social-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('social')">&times;</span>
+            <h2>Social Media Marketing Details</h2>
+            <p>We create engaging content, manage ads, and grow your audience on social platforms. From strategy to execution, we handle everything to boost likes, shares, and conversions. Our campaigns are tailored to your brand, ensuring maximum ROI. Starting at $199/month.</p>
+        </div>
+    </div>
+    <div id="content-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('content')">&times;</span>
+            <h2>Content Marketing Details</h2>
+            <p>Custom content creation including blogs, videos, and infographics. SEO-optimized and distributed across channels for maximum reach. Builds authority and drives long-term engagement. Pricing starts at $399/month.</p>
+        </div>
+    </div>
+    <div id="email-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('email')">&times;</span>
+            <h2>Email Marketing Details</h2>
+            <p>Personalized campaigns with automation and segmentation. Increases open rates and conversions through targeted messaging. Ideal for lead nurturing. Services from $149/month.</p>
+        </div>
+    </div>
+    <div id="analytics-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('analytics')">&times;</span>
+            <h2>Analytics and Reporting Details</h2>
+            <p>Detailed reports using Google Analytics and other tools. Insights on KPIs, trends, and improvements. Ensures data-driven decisions. Monthly reports starting at $99.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 HN PRO Digital Marketing. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+        }
+        function openModal(service) {
+            document.getElementById(service + '-modal').style.display = 'block';
+        }
+        function closeModal(service) {
+            document.getElementById(service + '-modal').style.display = 'none';
+        }
+        window.onclick = function(event) {
+            if (event.target.className === 'modal') {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
